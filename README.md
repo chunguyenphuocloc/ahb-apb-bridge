@@ -2,7 +2,7 @@
 
 Synthesizable Verilog RTL design, self-checking verification testbench, and Intel Quartus Prime FPGA project for an **AMBA 3 AHB-Lite to AMBA 4 APB4 Protocol Bridge Subsystem** integrating **four memory-mapped APB peripheral slaves** (GPIO, Programmable Timer, UART Transmitter, and 7-Segment Display Controller) targeting the **Terasic DE2-115 (Cyclone IV E `EP4CE115F29C7`)** FPGA board.
 
-> Related course portfolio: [`https://github.com/<USERNAME>/digital-system-design`](https://github.com/<USERNAME>/digital-system-design)
+> Related course portfolio: [`https://github.com/chunguyenphuocloc/digital-system-design`](https://github.com/chunguyenphuocloc/digital-system-design)
 
 ## Subsystem Architecture & Memory Map
 
