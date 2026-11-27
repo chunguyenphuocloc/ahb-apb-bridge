@@ -1,0 +1,36 @@
+# Quartus Prime build artifacts & bitstreams
+db/
+incremental_db/
+output_files/
+simulation/
+greybox_tmp/
+hc_output/
+*.sof
+*.pof
+*.rbf
+*.jam
+*.jbc
+*.jdi
+*.pin
+*.rpt
+*.smsg
+*.done
+*.qws
+*.sld
+
+# Icarus Verilog / ModelSim / GHDL build & waveform outputs
+*.vcd
+*.vvp
+*.out
+*.o
+*.cf
+*.wlf
+work/
+transcript
+vsim.wlf
+
+# Secrets & OS files
+.env
+.DS_Store
+Thumbs.db
+~$*

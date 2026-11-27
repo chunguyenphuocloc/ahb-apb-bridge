@@ -1,0 +1,45 @@
+﻿[*]
+[*] GTKWave Analyzer Save File for AMBA AHB-Lite to APB Subsystem
+[*]
+[dumpfile] "D:\Study\Digital Signal Design\Midterm Project\sim\subsystem.vcd"
+[savefile] "D:\Study\Digital Signal Design\Midterm Project\sim\subsystem.gtkw"
+[timestart] 0
+[size] 1600 900
+[pos] -1 -1
+*-18.000000 1000000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_ahb_to_apb_subsystem.
+[treeopen] tb_ahb_to_apb_subsystem.dut.
+@28
+tb_ahb_to_apb_subsystem.clk
+tb_ahb_to_apb_subsystem.rst_n
+@22
+tb_ahb_to_apb_subsystem.haddr[31:0]
+@28
+tb_ahb_to_apb_subsystem.htrans[1:0]
+tb_ahb_to_apb_subsystem.hwrite
+@22
+tb_ahb_to_apb_subsystem.hwdata[31:0]
+@28
+tb_ahb_to_apb_subsystem.hreadyout
+tb_ahb_to_apb_subsystem.hresp
+@22
+tb_ahb_to_apb_subsystem.hrdata[31:0]
+@28
+tb_ahb_to_apb_subsystem.dut.PSEL[3:0]
+tb_ahb_to_apb_subsystem.dut.PENABLE
+tb_ahb_to_apb_subsystem.dut.PWRITE
+@22
+tb_ahb_to_apb_subsystem.dut.PADDR[31:0]
+tb_ahb_to_apb_subsystem.dut.PWDATA[31:0]
+@28
+tb_ahb_to_apb_subsystem.dut.mux_pready
+tb_ahb_to_apb_subsystem.dut.mux_pslverr
+@22
+tb_ahb_to_apb_subsystem.dut.mux_prdata[31:0]
+tb_ahb_to_apb_subsystem.gpio_o[31:0]
+tb_ahb_to_apb_subsystem.hex0[6:0]
+@28
+tb_ahb_to_apb_subsystem.pwm_out
+tb_ahb_to_apb_subsystem.uart_txd
+[pattern_trace] 1
+[pattern_trace] 0
